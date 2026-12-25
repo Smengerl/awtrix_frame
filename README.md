@@ -88,12 +88,16 @@ Printer Settings:
 
 The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
 
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG (diffuser: PLA), 20 % gyroid infill, supports (tree, auto) for the two covers and the push button clicker.
+
+The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
+
 **Diffuser**
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `diffusor.stl` | <img src="print/png/diffusor.png" width="200"/> | 2 | as loaded | 2 h 16 min | 19 g |
-| `grid_middle.stl` | <img src="print/png/grid_middle.png" width="200"/> | 2 | as loaded | 33 min | 11 g |
+| `grid_middle.stl` | <img src="print/png/grid_middle.png" width="200"/> | 2 | as loaded | 34 min | 11 g |
 | `grid_side.stl` | <img src="print/png/grid_side.png" width="200"/> | 4 | as loaded | 20 min | 5.8 g |
 | **Total** | | | | **6 h 58 min** | **83 g** |
 
@@ -113,8 +117,8 @@ The STL files are already turned into print orientation: load them as they are (
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `pushbutton_base.stl` | <img src="print/png/pushbutton_base.png" width="200"/> | 1 | as loaded | 16 min | 3.0 g |
-| `pushbutton_clicker.stl` | <img src="print/png/pushbutton_clicker.png" width="200"/> | 1 | as loaded, enable supports | 56 min | 8.8 g |
-| **Total** | | | | **1 h 12 min** | **12 g** |
+| `pushbutton_clicker.stl` | <img src="print/png/pushbutton_clicker.png" width="200"/> | 1 | as loaded, enable supports | 32 min | 8.0 g |
+| **Total** | | | | **48 min** | **11 g** |
 
 **Cover**
 
