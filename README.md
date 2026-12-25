@@ -88,10 +88,6 @@ Printer Settings:
 
 The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
 
-**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG (diffuser: PLA), 20 % gyroid infill, supports (tree, auto) for the two covers and the push button clicker.
-
-The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
-
 **Diffuser**
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
