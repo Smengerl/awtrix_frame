@@ -8,6 +8,9 @@
 | `../print/diffusor/grid_middle.stl` | <img src="./diffusor/grid_middle.png"/> | 2        | Use full black PETG for best stability and contrast |
 | `../print/diffusor/grid_side.stl`   | <img src="./diffusor/grid_side.png"/>   | 4        | Use full black PETG for best stability and contrast |
 
+**Printing `diffusor.stl`:** the STL is already turned into print orientation, with the closed surface on the print bed. Print it like that **without supports**.
+[`diffusor_P2S.3mf`](../print/diffusor/diffusor_P2S.3mf) is a Bambu Studio project with both diffusors on one plate for the Bambu Lab P2S (0.4 mm nozzle, *0.20mm Standard*, PLA Basic, textured PEI plate, 20 % gyroid infill, no supports; slicer estimate about 4 h and 37 g). Not test printed.
+
 Assembly:
 - Snap in the grids to the diffusor from both directions
 - Use the larger "middle grid" to tie both diffusor part together as shown in assembly animation
