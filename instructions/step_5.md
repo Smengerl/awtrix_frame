@@ -5,7 +5,7 @@ Print [antislip.stl](../print/antislip/antislip.stl) (32 × 6 × 2 mm) 11 times:
 
 Assemble these pads at the indicated locations on the base and cover via double sided tape. 
 
-Alternatively you can use standard non-slip pads or even cut peaces of standard rubber pads and attach them with double sided tape.
+Alternatively you can use standard non-slip pads or even cut pieces of standard rubber pads and attach them with double sided tape.
 
 Location of the pads for upright position:
 <img src="./antislip/antislip_upright.png"/>
