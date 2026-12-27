@@ -21,7 +21,7 @@ AWTRIX is an amazing and highly flexible visualization companion for smart home 
     - Buzzer for notifications or alarms.
 
 ## Examples
-| Time/date (AWTRIX build in) | Spotify (Custom app) | Customization example (different covers) |
+| Time/date (AWTRIX built-in) | Spotify (Custom app) | Customization example (different covers) |
 | --------------------------- | -------------------- | ----------------------------------------- |
 | <img src="./instructions/photos/usecase_clock.jpg" width="320" /> | <img src="./instructions/photos/usecase_spotify.jpg" width="320" /> | <img src="./instructions/photos/variations.jpg" width="320" /> |
 
@@ -46,7 +46,7 @@ Mandatory parts:
 | 8 USD      | 1        | WS2812B matrix 8x32 | <a href="https://de.aliexpress.com/item/4001296811800.html">AliExpress</a> |  |
 | 1 USD      | 1        | 4 pushbutton element | <a href="https://de.aliexpress.com/item/1005008219549275.html">AliExpress</a> | Connect the outputs of the two middle buttons to "OR" their signal. Unsolder the LED for a cleaner look. |
 | 2 USD      | 1        | semi-transparent acrylic board | <a href="https://de.aliexpress.com/item/32857098929.html">AliExpress</a> | Optional. Best results with semi-transparent black acrylic (2mm thick). Thinner sheets may need glue. Minimum size: 338x98mm. |
-| <1 USD     | 25       | Flathead screws M2,5 or M3. 6mm. e.g. DIN 7984 | <a href="https://de.aliexpress.com/item/1005006166060947.html">AliExpress</a> | Use low-head screws (e.g., laptop screws) for a better appearance. |
+| <1 USD     | 25       | Low-head screws M3×6, e.g. DIN 7984 | <a href="https://de.aliexpress.com/item/1005006166060947.html">AliExpress</a> | Low heads look better. M2.5 does not hold in the 2.5 mm core holes. 14 join the base, 7 fix the covers, 4 the push button unit. |
 
 Optional parts:
 
@@ -153,7 +153,7 @@ This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 I
 
 ## Authors
 
-- Simon Gerlach <https://github.com/Smenger>
+- Simon Gerlach <https://github.com/Smengerl>
 
 ---
 

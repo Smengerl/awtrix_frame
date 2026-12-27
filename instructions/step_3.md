@@ -7,7 +7,7 @@
 
 
 Assembly:
-- Place 4 button module PCN on top of pushbutton base and screws it to the base
+- Place 4 button module PCB on top of the pushbutton base and screw it to the base
 - Press pushbutton top "clicker" to the 4 button module. Each button's hat need to fit into one of the foreseen holes in the clicker 
 
 ![assembly](./pushbutton/pushbutton_assembly.gif)
