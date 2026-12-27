@@ -4,11 +4,12 @@ Notes:
 - Consider fuzzy skin for outside walls
 - Use a nice color to personalize your AWTRIX
 - Printing in depicted direction requires supports only at the location of the pushbuttons (consider disable auto supports and use paint-on supports at these locations)
+- Print `cover_right.stl` with the wall generator *Arachne* (Bambu Studio: *Quality* > *Wall generator*). At one corner, next to the slot for the acrylic board, a narrow lip is only 0.4 mm thick, less than one line. The default *Classic* leaves it out
 
 | Filename                         | Thumbnail                            | Required | Notes |
 | -------------------------------- | ------------------------------------ | -------- | ------|
 | `../print/cover/cover_left.stl`  | <img src="./cover/cover_left.png"/>  | 1        |       |
-| `../print/cover/cover_right.stl` | <img src="./cover/cover_right.png"/> | 1        |       |
+| `../print/cover/cover_right.stl` | <img src="./cover/cover_right.png"/> | 1        | Use wall generator *Arachne*, see notes |
 
 
 Cut the acrylic board as shown:

@@ -2,6 +2,9 @@
 
 Note: no part of the base will be visible any longer once the cover is attached, so you can use up leftover filament
 
+> [!NOTE]
+> In December 2026 the locks of all five base parts moved by 0.8 mm to make the wall next to two screw holes thicker (1.2 mm instead of 0.4 mm). Parts from before and after this change do not fit together, so print all five from the same version. The new version has not been test printed yet.
+
 | Filename                             | Thumbnail                                | Required | Notes |
 | ------------------------------------ | -----------------------------------------| -------- | ------|
 | `../print/base/base_left.stl`        | <img src="./base/base_left.png"/>        | 1        | Invisible in assembled state |
