@@ -33,7 +33,7 @@ AWTRIX is an amazing and highly flexible visualization companion for smart home 
 - [Buy parts](#buy-parts)
 - [Printing and assembly](#printing-and-assembly)
 - [Customization ideas](#customization-ideas)
-- [Acknowledgements](#Acknowledgements)
+- [Acknowledgements](#acknowledgements)
 
 
 ## Buy parts
@@ -53,8 +53,8 @@ Optional parts:
 | Unit price | Quantity | Partname | Example | Notes |
 | ---------- | -------- | -------- | ------- | ----- |
 | 1 USD      | 1        | DF Player mini | <a href="https://de.aliexpress.com/item/1005006166800318.html">AliExpress</a> | For MP3 playback |
-| 1 USD      | 1        | Loudspeaker (8 Ohm) | <a href="https://de.aliexpress.com/item/1005006358049156.html">AliExpress</a> | For MP3 playback. Watch for dimensions |
-| <1 USD     | 1        | Buzzer | <a href="https://de.aliexpress.com/item/1005004883467830.html">AliExpress</a> | For notifications or alarms. |
+| 1 USD      | 1        | Loudspeaker (8 Ohm) | <a href="https://de.aliexpress.com/item/1005006358049156.html">AliExpress</a> | For MP3 playback. Must fit into a recess of 41 x 21 mm, for example 40 x 20 mm |
+| <1 USD     | 1        | Buzzer | <a href="https://de.aliexpress.com/item/1005004883467830.html">AliExpress</a> | For notifications or alarms. 12 mm diameter, up to 9 mm high |
 | <1 USD     | 1        | LDR (GL5516) | <a href="https://de.aliexpress.com/item/1005003021557603.html">AliExpress</a> | For automatic brightness adjustment. |
 
 
