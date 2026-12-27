@@ -77,7 +77,7 @@ The printing and assembly process consist of 5 steps:
 Printer Settings:
 - <B>Material</B>: PETG for most parts, TPU for anti-slip pads, and PLA for the diffuser.
 - <B>Orientation</B>: Print parts as shown in the thumbnails for the best results.
-- <B>Wall generator</B>: *Arachne* for the diffuser and the grids. The walls of the diffuser cups and the end walls of the grids are thinner than one line, the default *Classic* leaves them out.
+- <B>Wall generator</B>: *Arachne* for the diffuser, the grids and `cover_right.stl`. The walls of the diffuser cups, the end walls of the grids and a narrow lip at one corner of the right cover are thinner than one line, the default *Classic* leaves them out.
 - <B>Infill</B>: 20% Gyroid infill with Hilbert curve for first/top layers.
 - <B>Supports</B>: Not required unless explicitly mentioned.
 - <B>Surface Finish</B>: Use "fuzzy skin" for a textured look on outer walls.
@@ -85,7 +85,7 @@ Printer Settings:
 
 ### Print time and material
 
-**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG (diffuser: PLA), 20 % gyroid infill, wall generator *Arachne* for the diffuser and the grids (*Classic* for the other parts), supports (tree, auto) for the two covers and the push button clicker.
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG (diffuser: PLA), 20 % gyroid infill, wall generator *Arachne* for the diffuser, the grids and `cover_right.stl` (*Classic* for the other parts), supports (tree, auto) for the two covers and the push button clicker.
 
 The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
 
@@ -122,8 +122,8 @@ The STL files are already turned into print orientation: load them as they are (
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `cover_left.stl` | <img src="print/png/cover_left.png" width="200"/> | 1 | as loaded, enable supports | 1 h 24 min | 44 g |
-| `cover_right.stl` | <img src="print/png/cover_right.png" width="200"/> | 1 | as loaded, enable supports | 1 h 22 min | 45 g |
-| **Total** | | | | **2 h 46 min** | **89 g** |
+| `cover_right.stl` | <img src="print/png/cover_right.png" width="200"/> | 1 | as loaded, enable supports, wall generator *Arachne* | 1 h 24 min | 45 g |
+| **Total** | | | | **2 h 48 min** | **89 g** |
 
 ## Customization ideas
 
