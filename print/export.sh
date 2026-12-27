@@ -13,6 +13,7 @@ for f in "$tmp"/stl/*.stl; do
         base_*) cp "$f" print/base/ ;;
         cover_*) cp "$f" print/cover/ ;;
         pushbutton_*) cp "$f" print/pushbutton/ ;;
+        antislip.stl) cp "$f" print/antislip/ ;;
         diffusor.stl | grid_*) cp "$f" print/diffusor/ ;;
         *) echo "unexpected part: $f" >&2; exit 1 ;;
     esac
