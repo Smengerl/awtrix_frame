@@ -18,6 +18,7 @@ It writes 13 STL files, 13 part pictures and the renderings `back`, `left`, `rig
 The animations `instructions/<step>/<step>_assembly.gif` come from the storyboards of the design, see [Assembly animations](#assembly-animations).
 
 Not generated: the `.3mf` project, the pictures in `instructions/<step>/` and the photos.
+The pictures of the lower base and the push buttons there are cropped copies from `print/png/`.
 `instructions/base/electronics_placement.png` shows views of the design with labels added by hand: draw it again if an
 opening or the position of a part changes.
 
@@ -33,7 +34,7 @@ Each part is a component. The end of the timeline must be active: if the marker 
   outline of the button board (its holes match `pushbutton_base`), heights and small components.
 - One pad in `Rubber_back` is only 20.5 mm long on purpose: it keeps the hole for the BOOT/EN button free.
 - Materials as in the printer settings of `README.md`: `PLA` for the diffuser, `TPU` for the pads, `PETG` for all other printed parts.
-  A new material also resets the colour: set the appearance again (white, or satin steel for the lower base and the push buttons).
+  A new material also resets the colour: set the appearance again (white, or `PETG grau` for the lower base and the push buttons).
 - `Acryl` has its own appearance `Acryl schwarz getönt`. The library glass looks grey in front of the white diffuser.
 - Named views (`fusion_export.py --doc awtrix views`): `back`, `left`, `right`, `top`, all bodies visible. The older
   views `UNTERSEITE`, `Pushbutton` and `Pushbutton_clicker` are not used in the repository.
