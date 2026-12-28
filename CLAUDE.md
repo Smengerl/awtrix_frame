@@ -17,7 +17,7 @@ It writes 13 STL files, 13 part pictures and the renderings `back`, `left`, `rig
 
 The animations `instructions/<step>/<step>_assembly.gif` come from the storyboards of the design, see [Assembly animations](#assembly-animations).
 
-Not generated: the `.3mf` project, the pictures in `instructions/<step>/` and the photos. The `.avi` files there are older videos and are not used.
+Not generated: the `.3mf` project, the pictures in `instructions/<step>/` and the photos.
 `instructions/base/electronics_placement.png` shows views of the design with labels added by hand: draw it again if an
 opening or the position of a part changes.
 
