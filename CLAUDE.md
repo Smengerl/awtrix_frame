@@ -15,7 +15,9 @@ With `awtrix` open and active in Fusion, run from the root of this repository:
 
 It writes 13 STL files, 13 part pictures and the renderings `back`, `left`, `right`, `top`.
 
-Not generated: the `.3mf` project, the pictures and animations in `instructions/<step>/` and the photos.
+The animations `instructions/<step>/<step>_assembly.gif` come from the storyboards of the design, see [Assembly animations](#assembly-animations).
+
+Not generated: the `.3mf` project, the pictures in `instructions/<step>/` and the photos. The `.avi` files there are older videos and are not used.
 `instructions/base/electronics_placement.png` shows views of the design with labels added by hand: draw it again if an
 opening or the position of a part changes.
 
@@ -45,3 +47,29 @@ Each part is a component. The end of the timeline must be active: if the marker 
 - An STL can differ only in how finely curves are divided (up to 0.04 mm): that is not a change.
 - If an STL changed, slice it again and update weight and print time in `README.md`.
 - The design is kept read-only (limit of 10 editable documents). If you unlock it for a change, save and lock it again.
+
+## Assembly animations
+
+Each step has its own storyboard in the design `awtrix` (800 x 600), published as a video and converted to GIF. They follow the
+steps in `instructions/step_*.md`: if a step changes there, change the storyboard too.
+
+| Storyboard | GIF | Length |
+| ---------- | --- | ------ |
+| `Montage_1_Diffusor` | `instructions/diffusor/diffusor_assembly.gif` | 6 s |
+| `Montage_2_Base` | `instructions/base/base_assembly.gif` | 14 s |
+| `Montage_3_Pushbutton` | `instructions/pushbutton/pushbutton_assembly.gif` | 7 s |
+| `Montage_4_Cover` | `instructions/cover/cover_assembly.gif` | 14 s |
+
+`Diffusor`, `Base`, `Pushbutton` and `Cover` are the older storyboards without the electronics.
+
+1. Open `awtrix`, switch to the workspace *Animation* and activate the storyboard.
+2. Switch view recording **on** (*View*), otherwise the video ignores the camera moves. While it is on, do not zoom, pan or
+   orbit: each move is recorded.
+3. *Publish > Publish Video*: current storyboard, 800 x 600. Save as MP4 on the computer, outside this repository.
+4. Convert it from the root of this repository, for example `base.mp4`:
+
+   ```bash
+   ffmpeg -y -i base.mp4 -vf "fps=10,split[a][b];[a]palettegen=max_colors=64:stats_mode=full[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" -loop 0 instructions/base/base_assembly.gif
+   ```
+
+5. Close the design without saving.
