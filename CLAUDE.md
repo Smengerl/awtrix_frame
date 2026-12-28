@@ -73,3 +73,8 @@ steps in `instructions/step_*.md`: if a step changes there, change the storyboar
    ```
 
 5. Close the design without saving.
+
+## Fusion archive
+
+`print/fusion_export.f3z` is the complete design `awtrix` including the linked screws and storyboards. Save the design first, wait until the
+upload is finished, then *File > Export*, type *f3z*, on the computer. Do not switch to another design until the file is there.
